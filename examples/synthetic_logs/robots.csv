@@ -1,0 +1,3 @@
+id,name,site,hardware_version
+robot-a,Atlas Cell A,lab-west,arm-v4
+robot-b,Atlas Cell B,lab-west,arm-v4

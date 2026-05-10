@@ -1,0 +1,20 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Local RobotLog workspaces and generated indexes.
+.robotlog/
+.robotlog_test/
+
+# Downloaded/generated real datasets can be recreated with `robotlog fetch-dataset`.
+examples/guardian_ur5_failures/
+examples/uci_robot_failures/
+examples/uci_robot_failures_lp1/

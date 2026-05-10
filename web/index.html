@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RobotLog Explorer</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>RobotLog Explorer</h1>
+        <p id="status">Checking local workspace...</p>
+      </div>
+      <button id="refresh">Refresh</button>
+    </header>
+
+    <main class="layout">
+      <section class="panel chat-panel">
+        <div id="messages" class="messages"></div>
+        <form id="chat-form" class="composer">
+          <input
+            id="question"
+            autocomplete="off"
+            placeholder="Ask about torque limits, policy success rates, failures..."
+          />
+          <button type="submit">Ask</button>
+        </form>
+      </section>
+
+      <aside class="panel side-panel">
+        <h2>Index Logs</h2>
+        <form id="index-form" class="stack">
+          <input id="path" placeholder="/path/to/robot/logs" />
+          <button type="submit">Index</button>
+        </form>
+        <h2>Workspace Counts</h2>
+        <div id="counts" class="counts"></div>
+        <h2>Recent Episodes</h2>
+        <div id="episodes" class="episodes"></div>
+        <h2>Episode Detail</h2>
+        <div id="episode-detail" class="episode-detail muted">Select an episode.</div>
+      </aside>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
